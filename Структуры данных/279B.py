@@ -1,0 +1,1 @@
+import sysinput = sys.stdin.readlinen, t = map(int, input().split())books = list(map(int, input().split()))left = 0total = 0ans = 0for right in range(n):    total += books[right]    while total > t:        total -= books[left]        left += 1    ans = max(ans, right - left + 1)print(ans)
